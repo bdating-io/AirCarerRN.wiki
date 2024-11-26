@@ -11,9 +11,9 @@
 ________________________________________
 ## 2. Task Creation
 ### •	Process:
-o	Post a task by entering cleaning requirements, selecting the property type, and providing additional instructions.
-o	Specify cleaning date, budget, and upload photos for clarity.
-o	Submit the task and view the task summary.
+* Post a task by entering cleaning requirements, selecting the property type, and providing additional instructions.
+* Specify cleaning date, budget, and upload photos for clarity.
+* Submit the task and view the task summary.
 •	Steps:
 1.	Navigate to "Need a hand" and select "Post a task."
 2.	Fill in task details including cleaning type and property description.
@@ -22,9 +22,9 @@ o	Submit the task and view the task summary.
 ________________________________________
 ## 3. Task Monitoring
 ### •	Process:
-o	View the posted tasks and track the progress of bookings.
-o	Check details like location, budget, and cleaning schedule.
-o	Update or cancel tasks if necessary.
+* View the posted tasks and track the progress of bookings.
+* Check details like location, budget, and cleaning schedule.
+* Update or cancel tasks if necessary.
 ### •	Steps:
 1.	Go to the "Task List" or "Booking" section.
 2.	Check the status (e.g., waiting for acceptance, in progress, completed).
@@ -32,8 +32,8 @@ o	Update or cancel tasks if necessary.
 ________________________________________
 ## 4. Feedback
 ### •	Process:
-o	Leave feedback for cleaning services after completion.
-o	Rate the service provider based on the experience.
+* Leave feedback for cleaning services after completion.
+* Rate the service provider based on the experience.
 ### •	Steps:
 1.	Navigate to the "Booking" section.
 2.	Select the completed task and provide a star rating and written feedback.
@@ -41,22 +41,11 @@ ________________________________________
 
 
 
-
-
-
-
-
-
-
-
-
-
-
 # Cleaner Use Cases
 ## 1. Registration and Login
 ### •	Process:
-o	Cleaners register by providing personal details and agreeing to terms of service.
-o	Login with credentials to access tasks.
+* Cleaners register by providing personal details and agreeing to terms of service.
+* Login with credentials to access tasks.
 ### •	Steps:
 1.	Select "I am a service provider" on the role selection screen.
 2.	Complete the registration form.
@@ -64,9 +53,9 @@ o	Login with credentials to access tasks.
 ________________________________________
 ## 2. Task Bidding and Acceptance
 ### •	Process:
-o	View available tasks based on location and type of cleaning.
-o	Submit a bid or accept a task at the proposed price.
-o	Confirm acceptance to finalize the booking.
+* View available tasks based on location and type of cleaning.
+* Submit a bid or accept a task at the proposed price.
+* Confirm acceptance to finalize the booking.
 ### •	Steps:
 1.	Access the "Listings" section to see available tasks.
 2.	Filter tasks by location, property type, or other criteria.
@@ -74,8 +63,8 @@ o	Confirm acceptance to finalize the booking.
 ________________________________________
 ## 3. Task Management
 ### •	Process:
-o	Check the details of accepted tasks including client instructions and deadlines.
-o	Update the task status to "In Progress" and "Completed."
+* Check the details of accepted tasks including client instructions and deadlines.
+* Update the task status to "In Progress" and "Completed."
 ### •	Steps:
 1.	Open "Orders" to view accepted tasks.
 2.	Communicate with the client if additional instructions are needed.
@@ -83,8 +72,8 @@ o	Update the task status to "In Progress" and "Completed."
 ________________________________________
 ## 4. Feedback Management
 ### •	Process:
-o	Review feedback left by customers.
-o	Maintain high ratings to attract more bookings.
+* Review feedback left by customers.
+* Maintain high ratings to attract more bookings.
 ### •	Steps:
 1.	Go to the "Profile" section to view feedback history.
 2.	Address any complaints or concerns through the messaging system.
@@ -92,42 +81,27 @@ ________________________________________
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 # Admin Use Cases
 ## 1. User Management
 ### •	Process:
-o	Monitor registrations and approve or reject user accounts.
-o	Manage account settings for both property managers and cleaners.
+* Monitor registrations and approve or reject user accounts.
+* Manage account settings for both property managers and cleaners.
 ### •	Steps:
 1.	Access the admin panel and navigate to the "Users" section.
 2.	Review pending registrations and approve or deny access.
 ________________________________________
 ## 2. Task Moderation
 ### •	Process:
-o	Review tasks posted by property managers to ensure compliance with platform policies.
-o	Moderate inappropriate or incomplete task descriptions.
+* Review tasks posted by property managers to ensure compliance with platform policies.
+* Moderate inappropriate or incomplete task descriptions.
 ### •	Steps:
 1.	Go to the "Tasks" section in the admin panel.
 2.	Review task details and edit or remove inappropriate posts.
 ________________________________________
 ## 3. Dispute Resolution
 ### •	Process:
-o	Resolve disputes between cleaners and property managers.
-o	Provide refunds or adjustments if necessary.
+* Resolve disputes between cleaners and property managers.
+* Provide refunds or adjustments if necessary.
 ### •	Steps:
 1.	Access the "Disputes" section in the admin panel.
 2.	Investigate complaints and mediate between parties.
@@ -135,30 +109,12 @@ o	Provide refunds or adjustments if necessary.
 ________________________________________
 ## 4. Reporting and Analytics
 ### •	Process:
-o	Generate reports on platform usage, task completions, and user satisfaction.
-o	Monitor trends to improve services.
+* Generate reports on platform usage, task completions, and user satisfaction.
+* Monitor trends to improve services.
 ### •	Steps:
 1.	Navigate to the "Reports" section.
 2.	Select metrics to view detailed analytics.
 ________________________________________
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 # Customer Use Case
@@ -166,14 +122,14 @@ ________________________________________
 Purpose: Customers need to register to access the platform and manage their tasks.
 ### Process:
 1.	Access Registration Page:
-o	Open the app and select "I am a customer" on the role selection screen.
+* Open the app and select "I am a customer" on the role selection screen.
 2.	Create an Account:
-o	Enter your email, name, and password in the registration form.
-o	Confirm your password and agree to the AirCarer policy.
-o	Tap "Submit" to complete the registration.
-### 3.	Login:
-o	On the login screen, enter your registered email and password.
-o	Tap "Login" to access your account.
+* Enter your email, name, and password in the registration form.
+* Confirm your password and agree to the AirCarer policy.
+* Tap "Submit" to complete the registration.
+3.	Login:
+* On the login screen, enter your registered email and password.
+* Tap "Login" to access your account.
 ________________________________________
 ## 2. Posting a Task
 Purpose: Customers can post cleaning or maintenance tasks with detailed requirements.
