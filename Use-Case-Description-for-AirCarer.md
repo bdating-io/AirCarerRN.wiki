@@ -1,7 +1,7 @@
 # Property Manager Use Cases
 ## 1. Registration and Login
 ### •	Process:
-* The property manager can create an account by providing an email, name, and password.
+* The property manager can create an account by providing mobile number or an email/google, name, and password.
 * Login with email and password for existing accounts.
 * View or accept terms of service during registration.
 ### •	Steps:
