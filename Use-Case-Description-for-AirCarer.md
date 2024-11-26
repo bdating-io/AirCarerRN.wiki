@@ -135,31 +135,31 @@ ________________________________________
 Purpose: Customers can post cleaning or maintenance tasks with detailed requirements.
 ### Process:
 1.	Navigate to Task Posting:
-o	On the homepage, select "Need a hand?" or "Post a task."
+* On the homepage, select "Need a hand?" or "Post a task."
 2.	Provide Task Details:
-o	Select property type: Choose a property from your saved list or add a new one.
-o	Choose cleaning type: Pick options such as "Regular" or "End of Lease."
-o	Supplies: Specify whether the cleaner needs to bring supplies.
-o	Describe cleaning needs: Enter a detailed description of what needs to be cleaned (minimum 25 words).
+* Select property type: Choose a property from your saved list or add a new one.
+* Choose cleaning type: Pick options such as "Regular" or "End of Lease."
+* Supplies: Specify whether the cleaner needs to bring supplies.
+* Describe cleaning needs: Enter a detailed description of what needs to be cleaned (minimum 25 words).
 3.	Set Date and Budget:
-o	Select the cleaning date or mark as flexible.
-o	Enter the expected cleaning duration.
-o	Specify your budget for the task.
+* Select the cleaning date or mark as flexible.
+* Enter the expected cleaning duration.
+* Specify your budget for the task.
 4.	Add Photos:
-o	Upload photos to help cleaners understand the job better.
+* Upload photos to help cleaners understand the job better.
 5.	Review and Confirm:
-o	Review the task summary (cleaning type, date, location, and budget).
-o	Tap "Post your request" to finalize.
+* Review the task summary (cleaning type, date, location, and budget).
+* Tap "Post your request" to finalize.
 ________________________________________
 ## 3. Task Browsing and Booking
 Purpose: View tasks you've posted, their status, and manage bookings.
 ### Process:
 1.	Task List Overview:
-o	Navigate to "My Tasks" to view posted tasks.
-o	Tasks display details such as room type, budget, property location, and cleaning date.
+* Navigate to "My Tasks" to view posted tasks.
+* Tasks display details such as room type, budget, property location, and cleaning date.
 2.	View Task Details:
-o	Tap "See Detail" to view the full task description.
-o	Check available offers and accept a suitable one.
+* Tap "See Detail" to view the full task description.
+* Check available offers and accept a suitable one.
 3.	Booking Confirmation:
 o	Once a cleaner accepts the task, the task status changes to "In Progress."
 o	Confirm or cancel bookings as needed.
