@@ -1,16 +1,16 @@
 # Property Manager Use Cases
 ## 1. Registration and Login
 ### •	Process:
-o	The property manager can create an account by providing an email, name, and password.
-o	Login with email and password for existing accounts.
-o	View or accept terms of service during registration.
+* The property manager can create an account by providing an email, name, and password.
+* Login with email and password for existing accounts.
+* View or accept terms of service during registration.
 ### •	Steps:
 1.	Select "I am a customer" on the role selection screen.
 2.	Register or log in using the provided forms.
 3.	Access profile settings to customize account details.
 ________________________________________
 ## 2. Task Creation
-•	Process:
+### •	Process:
 o	Post a task by entering cleaning requirements, selecting the property type, and providing additional instructions.
 o	Specify cleaning date, budget, and upload photos for clarity.
 o	Submit the task and view the task summary.
