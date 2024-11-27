@@ -3,10 +3,10 @@
 
 # Property Manager Use Cases
 ##1. Registration and Login
-Purpose:
+### Purpose:
 Register to access the platform and manage your tasks.
 
-###Steps:
+### Steps:
 1. Select Role: Tap "I am a Customer" on the role selection screen.
 2. Registration:
 Enter your email, name, and password.
