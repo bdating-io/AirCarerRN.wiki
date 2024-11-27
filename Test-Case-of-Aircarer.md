@@ -1,4 +1,4 @@
-# Test Case 1: ### Admin Login Process with Valid Credentials
+Test Case 1:### Admin Login Process with Valid Credentials
 
 ## Test ID: ### TC001
 
