@@ -1,160 +1,153 @@
-# 1. Customer Use Cases
-## Login and Signup
+# 1. End-to-End Process and Use Case for Customers
+## 1.1 Login and Signup
 ### Business Process:
-Enable customers to securely log in or sign up for the system.
-### Steps:
-1.	Open App:
-* Tap "Login" if you already have an account or "Sign Up" for a new account.
-2.	Enter Phone Number:
-* Input your phone number, select your country, and tap Continue.
-3.	OTP Verification:
-* Check your SMS for a 5-digit OTP and input it.
-* If not received, tap Resend.
-4.	Alternative Login:
-* Use Google Authentication if preferred.
+Customers register and log in to the platform to post tasks, browse service providers, and manage bookings.
+### Use Case:
+•	Open the AirCarer app or website.
+•	Tap "Login" if you already have an account or "Sign Up" for a new account.
+•	Enter your phone number and country, then tap Continue.
+•	Verify your identity by entering the 5-digit OTP sent to your phone.
+•	Use Google Authentication if preferred for quicker access.
+•	Log in to the platform and access your dashboard.
 ________________________________________
-## Task Creation
-Business Process:
-Allow customers to post tasks for cleaners.
-### Steps:
-1.	Homepage:
-* Tap "Need a Hand?" to start creating a task.
-2.	Enter Task Details:
-* Provide the task title and choose the cleaning type (e.g., Regular or End of Lease).
-* Specify if the cleaner needs to bring supplies.
-* Add details like the property size and number of rooms.
-3.	Choose Date and Budget:
-* Select a deadline (specific date or flexible).
-* Enter your budget using the on-screen calculator.
-4.	Add Photos:
-* Upload up to 10 photos of the cleaning area.
-5.	Post Task:
-* Confirm the details and tap Post Your Request.
+## 1.2 Task Creation
+### Business Process:
+Customers create tasks to request cleaning or maintenance services from service providers.
+### Use Case:
+•	Navigate to the "Need a Hand?" section on the homepage.
+•	Enter the task title and specify details such as:
+o	Cleaning type (e.g., Regular, End of Lease).
+o	Whether supplies are required from the cleaner.
+o	Property size and number of rooms.
+•	Choose a date for the task (specific date or flexible).
+•	Add a budget using the provided calculator.
+•	Upload photos (up to 10) to illustrate the cleaning requirements.
+•	Review the task summary and tap Post Your Request to publish it.
 ________________________________________
-## Browse Tasks and Offers
-Business Process:
-Allow customers to view and accept offers from cleaners.
-### Steps:
-1.	Task List:
-* Access My Tasks to view posted tasks.
-* Tap on a task to view details and cleaner offers.
-2.	View Cleaner Profiles:
-* Check the cleaner’s completion rate, ratings, and reviews.
-* View their offer and proposed timeline.
-3.	Accept Offer:
-* Tap Accept Task to finalize the booking.
+## 1.3 Browse Tasks and Offers
+### Business Process:
+Customers browse through task offers and select suitable service providers.
+### Use Case:
+•	Open the My Tasks section to view all posted tasks.
+•	Tap on a task to view details, offers, and service provider profiles.
+•	Review cleaner profiles, including:
+o	Completion rates.
+o	Ratings and reviews.
+o	Proposed pricing and timelines.
+•	Tap Accept Task to finalize a booking with your chosen cleaner.
 ________________________________________
-## Profile and Account Management
-Business Process:
-Allow customers to update personal details and preferences.
-### Steps:
-1.	Access Account:
-* Navigate to Account to manage settings.
-2.	Update Information:
-* Edit your personal details (name, location, bio, etc.).
-* Add or edit payment methods under Payment Options.
-3.	View Notifications:
-* Adjust notification preferences in the Settings section.
+## 1.4 Profile and Account Management
+### Business Process:
+Customers manage their personal details, payment options, and preferences.
+### Use Case:
+•	Navigate to the Account section.
+•	Update profile information such as name, location, and bio.
+•	Manage payment methods under the Payment Options section.
+•	Adjust notification preferences in Settings.
 ________________________________________
+# 2. End-to-End Process and Use Case for Property Managers
+## 2.1 Registration and Login
+### Business Process:
+Property managers register and log in to access features like task creation, monitoring, and property management.
+### Use Case:
+•	Open the AirCarer app or website.
+•	Select "I am a customer" on the role selection screen.
+•	Register using email, phone number, or Google login.
+•	Agree to the terms of service and complete registration.
+•	Log in using your credentials to access the dashboard.
 ________________________________________
-# 2. Property Manager 
-## Property Management
-Business Process:
-Enable property managers to add and manage properties.
-### Steps:
-1.	Add Property:
-* Go to the Property List and tap Add Property.
-* Fill in property details, including address, type, and number of rooms.
-* Upload photos for reference.
-2.	View Properties:
-* View a list of all added properties with photos and details.
+## 2.2 Property Management
+### Business Process:
+Property managers add and manage properties to streamline task postings.
+### Use Case:
+•	Navigate to the Property List section and tap Add Property.
+•	Enter property details, including:
+o	Address.
+o	Type of property (e.g., apartment, house).
+o	Number of bedrooms and bathrooms.
+•	Upload photos of the property for reference.
+•	View and manage a list of all added properties, complete with photos and details.
 ________________________________________
-## Task Monitoring
-Business Process:
-Track ongoing tasks across properties.
-### Steps:
-1.	Browse Tasks:
-* Open the My Tasks section to view all active or completed tasks.
-2.	Task Details:
-* Tap on a task to view assigned cleaners, timeline, and task progress.
+## 2.3 Task Monitoring
+### Business Process:
+Property managers track ongoing tasks to ensure timely completion.
+### Use Case:
+•	Open the My Tasks section to view all active and completed tasks.
+•	Tap on a task to view assigned cleaners, progress timeline, and completion status.
 ________________________________________
-## Account and Dashboard
-Business Process:
-Manage the business profile and payment settings.
-### Steps:
-1.	Business Profile Setup:
-* Navigate to Account and add company details (e.g., name, address, and verification documents).
-2.	Earnings Dashboard:
-* Access the Dashboard to view earnings and performance metrics.
+## 2.4 Account and Dashboard
+### Business Process:
+Property managers manage business details and view performance metrics.
+### Use Case:
+•	Navigate to the Account section and update company details such as:
+o	Business name.
+o	Address.
+o	Verification documents.
+•	Access the Dashboard to track earnings, task completion rates, and overall performance metrics.
 ________________________________________
+# 3. End-to-End Process and Use Case for Cleaners
+## 3.1 Profile Setup
+### Business Process:
+Cleaners create a professional profile to attract clients and define their work preferences.
+### Use Case:
+•	Fill in personal details, including:
+o	First Name and Last Name.
+o	Phone Number and Email Address.
+o	Upload a professional profile picture.
+o	Add verification documents like ID and police clearance.
+•	Define pricing for cleaning services:
+o	Studio.
+o	1 Bedroom, 1 Bathroom.
+o	2 Bedrooms, 2 Bathrooms.
+•	Set availability using a calendar:
+o	Specify workdays and time slots (e.g., 9 AM - 5 PM).
+o	Add breaks or multiple shifts if needed.
 ________________________________________
-# 3. Cleaner 
-## Profile Setup
-Business Process:
-Enable cleaners to create detailed profiles.
-### Steps:
-1.	Create Profile:
-* Fill in personal details (name, background, etc.).
-* Upload verification documents for background checks.
-2.	Set Pricing:
-* Define your expected pricing for various cleaning tasks (e.g., Studio, 1 Bedroom).
-3.	Availability:
-* Set your work schedule using the calendar and time slots.
+## 3.2 Task Browsing
+### Business Process:
+Cleaners browse tasks posted by customers and select suitable ones.
+### Use Case:
+•	Open the Browse Tasks section to view available tasks.
+•	Use filters like location, task type, or budget to narrow down tasks.
+•	Tap on a task to view details and submit an offer, including your proposed timeline and price.
 ________________________________________
-## Task Browsing
-Business Process:
-Allow cleaners to browse and accept tasks.
-### Steps:
-1.	View Tasks:
-* Navigate to Browse Tasks to see available cleaning requests.
-* Use filters to refine the search (e.g., by location, task type).
-2.	Submit Offers:
-* Tap on a task to view details and submit your offer.
+## 3.3 Task Acceptance
+### Business Process:
+Cleaners accept tasks and manage their progress through the system.
+### Use Case:
+•	Tap Accept Task to confirm your interest in a job.
+•	Once the task is complete, update the status to Completed to notify the customer.
 ________________________________________
-## Task Acceptance
-Business Process:
-Enable cleaners to accept tasks and manage bookings.
-### Steps:
-1.	Accept Task:
-* Tap Accept Task to confirm your interest in the job.
-2.	Task Completion:
-* Mark the task as completed once finished.
+## 3.4 Skill and Language Settings
+### Business Process:
+Cleaners update their skills and languages to attract more customers.
+### Use Case:
+•	Add skills in Skills Settings (e.g., deep cleaning, equipment handling).
+•	Specify languages spoken in Language Settings to better cater to diverse customers.
 ________________________________________
-## Skill and Language Settings
-Business Process:
-Allow cleaners to showcase their expertise and language skills.
-### Steps:
-1.	Add Skills:
-* Go to Skills Settings and input relevant skills (e.g., transportation, cleaning specialties).
-2.	Language Proficiency:
-* List your spoken languages in Language Settings.
+# 4. End-to-End Process and Use Case for Admin
+## 4.1 User Management
+### Business Process:
+Admins manage user accounts to ensure compliance with platform guidelines.
+### Use Case:
+•	Verify and approve new user registrations (cleaners and property managers).
+•	Deactivate accounts for policy violations or unresolved disputes.
 ________________________________________
+## 4.2 Task Moderation
+### Business Process:
+Admins review posted tasks to ensure compliance and maintain quality.
+### Use Case:
+•	Review all posted tasks for completeness and compliance with platform policies.
+•	Edit or remove tasks with inappropriate content.
 ________________________________________
-# 4. Admin 
-## User Management
-Business Process:
-Enable admins to manage user accounts.
-### Steps:
-1.	Approve Accounts:
-* Verify and approve cleaner or property manager profiles.
-2.	Deactivate Accounts:
-* Remove or suspend accounts for policy violations.
-________________________________________
-## Task Moderation
-Business Process:
-Review posted tasks for compliance.
-### Steps:
-1.	Browse Tasks:
-* Review tasks for completeness and compliance with platform guidelines.
-2.	Edit Tasks:
-* Modify or remove inappropriate tasks.
-________________________________________
-## Platform Analytics
-Business Process:
-Track platform usage and performance.
-### Steps:
-1.	View Reports:
-* Access reports to monitor completed tasks, user activity, and revenue.
-2.	Optimize Operations:
-* Use insights to enhance user experience and resolve bottlenecks.
+## 4.3 Platform Analytics
+### Business Process:
+Admins track platform performance to identify areas for improvement.
+### Use Case:
+•	Access the Reports section to view metrics like:
+o	Total completed tasks.
+o	User activity levels.
+o	Revenue reports.
+•	Use insights to optimize operations and improve the platform experience.
+
 
