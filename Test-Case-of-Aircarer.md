@@ -1,8 +1,13 @@
-Test Case 1: Admin Login Process with Valid Credentials
-Test ID: TC001
-Description: Verify that an admin can successfully log in using valid credentials and access the admin dashboard.
-Preconditions: The admin user must have a valid username/email and password, and the account must be active.
-Test Steps:
+# Test Case 1: ### Admin Login Process with Valid Credentials
+
+## Test ID: ### TC001
+
+## Description: Verify that an admin can successfully log in using valid credentials and access the admin dashboard.
+
+## Preconditions: The admin user must have a valid username/email and password, and the account must be active.
+
+## Test Steps:
+
 Open the application and navigate to the Login Page.
 Enter the admin’s email/username and password in the respective fields.
 Click the "Login" button to submit the credentials.
