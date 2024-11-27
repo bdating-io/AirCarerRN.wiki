@@ -2,7 +2,7 @@
 ## AirCarer is a platform that connects property managers, cleaners, and service providers for efficient property management and cleaning services. This user manual outlines processes for customers, cleaners, and admins to maximize their experience.
 
 # Property Manager Use Cases
-##1. Registration and Login
+## 1. Registration and Login
 ### Purpose:
 Register to access the platform and manage your tasks.
 
