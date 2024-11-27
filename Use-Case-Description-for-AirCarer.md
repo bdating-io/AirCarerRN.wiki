@@ -1,19 +1,18 @@
 # Introduction
-## AirCarer is a platform that connects property managers, cleaners, and service providers for efficient property management and cleaning services. This user manual outlines processes for customers, cleaners, and admins to maximize their experience.
+## This document integrates the business process and corresponding use cases for AirCarer, creating a unified flow for property managers, service providers (cleaners, handypersons, etc.), and administrators.
 
-# Property Manager Use Cases
-## 1. Registration and Login
-### Purpose:
-Register to access the platform and manage your tasks.
+# 1 End-to-End Process and Use Case for Property Managers
+## 1.1 Registration and Login
+### Business Process:
+Property managers register and log in to the platform to access features like task creation and monitoring.
 
-### Steps:
-1. Select Role: Tap "I am a Customer" on the role selection screen.
-2. Registration:
-Enter your email, name, and password.
-Agree to AirCarer’s policies and submit.
-3. Login:
-Use your registered email and password.
-Tap "Login" to access your account.
+### Use Case:
+
+Access the AirCarer app or website.
+Select "I am a customer" on the role selection screen.
+Register using email, mobile, or Google login.
+Agree to terms of service and complete the process.
+Log in to access the dashboard.
 
 ## 1. Registration and Login
 ### •	Process:
