@@ -1,6 +1,6 @@
 # 1. Customer Use Cases
 ## Login and Signup
-### Purpose:
+### Business Process:
 Enable customers to securely log in or sign up for the system.
 ### Steps:
 1.	Open App:
@@ -14,7 +14,7 @@ Enable customers to securely log in or sign up for the system.
 * Use Google Authentication if preferred.
 ________________________________________
 ## Task Creation
-Purpose:
+Business Process:
 Allow customers to post tasks for cleaners.
 ### Steps:
 1.	Homepage:
@@ -32,7 +32,7 @@ Allow customers to post tasks for cleaners.
 * Confirm the details and tap Post Your Request.
 ________________________________________
 ## Browse Tasks and Offers
-Purpose:
+Business Process:
 Allow customers to view and accept offers from cleaners.
 ### Steps:
 1.	Task List:
@@ -45,7 +45,7 @@ Allow customers to view and accept offers from cleaners.
 * Tap Accept Task to finalize the booking.
 ________________________________________
 ## Profile and Account Management
-Purpose:
+Business Process:
 Allow customers to update personal details and preferences.
 ### Steps:
 1.	Access Account:
@@ -59,7 +59,7 @@ ________________________________________
 ________________________________________
 # 2. Property Manager 
 ## Property Management
-Purpose:
+Business Process:
 Enable property managers to add and manage properties.
 ### Steps:
 1.	Add Property:
@@ -70,7 +70,7 @@ Enable property managers to add and manage properties.
 * View a list of all added properties with photos and details.
 ________________________________________
 ## Task Monitoring
-Purpose:
+Business Process:
 Track ongoing tasks across properties.
 ### Steps:
 1.	Browse Tasks:
@@ -79,7 +79,7 @@ Track ongoing tasks across properties.
 * Tap on a task to view assigned cleaners, timeline, and task progress.
 ________________________________________
 ## Account and Dashboard
-Purpose:
+Business Process:
 Manage the business profile and payment settings.
 ### Steps:
 1.	Business Profile Setup:
@@ -90,7 +90,7 @@ ________________________________________
 ________________________________________
 # 3. Cleaner 
 ## Profile Setup
-Purpose:
+Business Process:
 Enable cleaners to create detailed profiles.
 ### Steps:
 1.	Create Profile:
@@ -102,7 +102,7 @@ Enable cleaners to create detailed profiles.
 * Set your work schedule using the calendar and time slots.
 ________________________________________
 ## Task Browsing
-Purpose:
+Business Process:
 Allow cleaners to browse and accept tasks.
 ### Steps:
 1.	View Tasks:
@@ -112,7 +112,7 @@ Allow cleaners to browse and accept tasks.
 * Tap on a task to view details and submit your offer.
 ________________________________________
 ## Task Acceptance
-Purpose:
+Business Process:
 Enable cleaners to accept tasks and manage bookings.
 ### Steps:
 1.	Accept Task:
@@ -121,7 +121,7 @@ Enable cleaners to accept tasks and manage bookings.
 * Mark the task as completed once finished.
 ________________________________________
 ## Skill and Language Settings
-Purpose:
+Business Process:
 Allow cleaners to showcase their expertise and language skills.
 ### Steps:
 1.	Add Skills:
@@ -132,7 +132,7 @@ ________________________________________
 ________________________________________
 # 4. Admin 
 ## User Management
-Purpose:
+Business Process:
 Enable admins to manage user accounts.
 ### Steps:
 1.	Approve Accounts:
@@ -141,7 +141,7 @@ Enable admins to manage user accounts.
 * Remove or suspend accounts for policy violations.
 ________________________________________
 ## Task Moderation
-Purpose:
+Business Process:
 Review posted tasks for compliance.
 ### Steps:
 1.	Browse Tasks:
@@ -150,7 +150,7 @@ Review posted tasks for compliance.
 * Modify or remove inappropriate tasks.
 ________________________________________
 ## Platform Analytics
-Purpose:
+Business Process:
 Track platform usage and performance.
 ### Steps:
 1.	View Reports:
