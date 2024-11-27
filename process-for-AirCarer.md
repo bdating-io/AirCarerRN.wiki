@@ -3,7 +3,7 @@
 ### Business Process:
 Customers register and log in to the platform to post tasks, browse service providers, and manage bookings.
 ### Use Case:
-* Open the AirCarer app or website.
+* Open the AirCarer app.
 * Tap "Login" if you already have an account or "Sign Up" for a new account.
 * Enter your phone number and country, then tap Continue.
 * Verify your identity by entering the 5-digit OTP sent to your phone.
