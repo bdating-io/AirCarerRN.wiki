@@ -7,12 +7,11 @@
 Property managers register and log in to the platform to access features like task creation and monitoring.
 
 ### Use Case:
-
-Access the AirCarer app or website.
-Select "I am a customer" on the role selection screen.
-Register using email, mobile, or Google login.
-Agree to terms of service and complete the process.
-Log in to access the dashboard.
+1. Access the AirCarer app or website.
+1. Select "I am a customer" on the role selection screen.
+1. Register using email, mobile, or Google login.
+1. Agree to terms of service and complete the process.
+1. Log in to access the dashboard.
 
 ## 1. Registration and Login
 ### •	Process:
