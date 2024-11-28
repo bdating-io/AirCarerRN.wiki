@@ -15,8 +15,6 @@ Customers register and log in to the platform to post tasks, browse service prov
 * Agree to the terms of service to complete the registration.
 * Log in to the platform and access your dashboard.
 
-![Login]("C:\Users\61486\Desktop\Air Carer Docs\ScreenShots\Login.png")
-
 ________________________________________
 ## 1.2 Task Creation
 ### Business Process:
