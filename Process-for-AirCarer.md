@@ -54,7 +54,8 @@ Property Managers managing properties add and manage properties to streamline ta
 * View and manage a list of all added properties, complete with photos and details.
 
 ### Figma Image
-![image](https://github.com/user-attachments/assets/28ab7fc4-2725-4f81-8b4a-e0c8edae2471)
+
+![image](https://github.com/user-attachments/assets/7d85ac4a-d2f2-4209-94fb-4531bb26ca9d)
 ________________________________________
 ## 1.4 Browse Tasks and Offers
 ### Business Process:
