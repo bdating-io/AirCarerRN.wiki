@@ -15,7 +15,7 @@ Customers register and log in to the platform to post tasks, browse service prov
 * Agree to the terms of service to complete the registration.
 * Log in to the platform and access your dashboard.
 
-### Figam Image
+### Figma Image
 ![image](https://github.com/user-attachments/assets/a1743886-870b-4ca6-8f58-6ee49faa389b)
 
 ________________________________________
@@ -33,7 +33,7 @@ Customers create tasks to request cleaning or maintenance services from service 
 * Upload photos (up to 10) to illustrate the cleaning requirements.
 * Review the task summary and tap Post Your Request to publish it.
 
-### Figam Image
+### Figma Image
 ![image](https://github.com/user-attachments/assets/839ffaeb-9535-47f5-b4c2-fa658faa0ee9)
 
 ![image](https://github.com/user-attachments/assets/28ab7fc4-2725-4f81-8b4a-e0c8edae2471)
@@ -52,7 +52,7 @@ customers managing properties add and manage properties to streamline task posti
 * Upload photos of the property for reference.
 * View and manage a list of all added properties, complete with photos and details.
 
-### Figam Image
+### Figma Image
 ________________________________________
 ## 1.4 Browse Tasks and Offers
 ### Business Process:
@@ -66,7 +66,7 @@ Customers browse through task offers and select suitable service providers.
 > Proposed pricing and timelines.
 * Tap Accept Task to finalize a booking with your chosen cleaner.
 
-### Figam Image
+### Figma Image
 
 
 ________________________________________
@@ -77,7 +77,7 @@ Customers and property managers monitor ongoing tasks to ensure timely completio
 * Open the My Tasks section to view all active and completed tasks.
 * Tap on a task to view assigned cleaners, progress timeline, and completion status.
 
-### Figam Image
+### Figma Image
 
 
 ________________________________________
@@ -94,7 +94,7 @@ Customers and property managers manage their personal or business details, payme
 * Adjust notification preferences in Settings.
 * Access the Dashboard (for property managers) to track earnings, task completion rates, and overall performance metrics.
 
-### Figam Image
+### Figma Image
 
 
 ________________________________________
@@ -116,7 +116,7 @@ Cleaners create a professional profile to attract clients and define their work 
 > Specify workdays and time slots (e.g., 9 AM - 5 PM).
 > Add breaks or multiple shifts if needed.
 
-### Figam Image
+### Figma Image
 
 
 ________________________________________
@@ -128,7 +128,7 @@ Cleaners browse tasks posted by customers and select suitable ones.
 * Use filters like location, task type, or budget to narrow down tasks.
 * Tap on a task to view details and submit an offer, including your proposed timeline and price.
 ___
-### Figam Image
+### Figma Image
 
 _____________________________________
 ## 2.3 Task Acceptance
@@ -138,7 +138,7 @@ Cleaners accept tasks and manage their progress through the system.
 * Tap Accept Task to confirm your interest in a job.
 * Once the task is complete, update the status to Completed to notify the customer.
 
-### Figam Image
+### Figma Image
 
 
 ________________________________________
@@ -149,7 +149,7 @@ Cleaners update their skills and languages to attract more customers.
 * Add skills in Skills Settings (e.g., deep cleaning, equipment handling).
 * Specify languages spoken in Language Settings to better cater to diverse customers.
 
-### Figam Image
+### Figma Image
 
 
 ________________________________________
@@ -161,7 +161,7 @@ Admins manage user accounts to ensure compliance with platform guidelines.
 * Verify and approve new user registrations (cleaners and property managers).
 * Deactivate accounts for policy violations or unresolved disputes.
 
-### Figam Image
+### Figma Image
 
 
 ________________________________________
@@ -172,7 +172,7 @@ Admins review posted tasks to ensure compliance and maintain quality.
 * Review all posted tasks for completeness and compliance with platform policies.
 * Edit or remove tasks with inappropriate content.
 
-### Figam Image
+### Figma Image
 
 
 
@@ -187,4 +187,4 @@ Admins track platform performance to identify areas for improvement.
 > Revenue reports.
 * Use insights to optimize operations and improve the platform experience.
 
-### Figam Image
+### Figma Image
