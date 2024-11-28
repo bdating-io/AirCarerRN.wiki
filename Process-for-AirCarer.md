@@ -98,6 +98,9 @@ Property Managers manage their personal or business details, payment options, an
 * Access the Dashboard (for property managers) to track earnings, task completion rates, and overall performance metrics.
 
 ### Figma Image
+![image](https://github.com/user-attachments/assets/2fb29b81-0c0b-4570-b295-23387ed211ce)
+
+
 
 
 ________________________________________
