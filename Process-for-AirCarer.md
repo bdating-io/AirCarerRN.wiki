@@ -37,7 +37,7 @@ Property Managers create tasks to request cleaning or maintenance services from 
 ### Figma Image
 ![image](https://github.com/user-attachments/assets/839ffaeb-9535-47f5-b4c2-fa658faa0ee9)
 
-![image](https://github.com/user-attachments/assets/28ab7fc4-2725-4f81-8b4a-e0c8edae2471)
+
 
 
 ________________________________________
@@ -54,6 +54,7 @@ Property Managers managing properties add and manage properties to streamline ta
 * View and manage a list of all added properties, complete with photos and details.
 
 ### Figma Image
+![image](https://github.com/user-attachments/assets/28ab7fc4-2725-4f81-8b4a-e0c8edae2471)
 ________________________________________
 ## 1.4 Browse Tasks and Offers
 ### Business Process:
@@ -118,6 +119,8 @@ Cleaners create a professional profile to attract clients and define their work 
 > Add breaks or multiple shifts if needed.
 
 ### Figma Image
+![image](https://github.com/user-attachments/assets/47e6d100-1611-4cc8-bcef-e7519ed97f86)
+
 
 
 ________________________________________
@@ -130,6 +133,7 @@ Cleaners browse tasks posted by customers and select suitable ones.
 * Tap on a task to view details and submit an offer, including your proposed timeline and price.
 ___
 ### Figma Image
+![image](https://github.com/user-attachments/assets/0696d4fb-e7ed-41bb-846f-2d1562565202)
 
 _____________________________________
 ## 2.3 Task Acceptance
@@ -140,6 +144,8 @@ Cleaners accept tasks and manage their progress through the system.
 * Once the task is complete, update the status to Completed to notify the customer.
 
 ### Figma Image
+![image](https://github.com/user-attachments/assets/ea1c365c-40a7-4728-ad5d-45051f76c3be)
+
 
 
 ________________________________________
@@ -151,6 +157,8 @@ Cleaners update their skills and languages to attract more customers.
 * Specify languages spoken in Language Settings to better cater to diverse customers.
 
 ### Figma Image
+![image](https://github.com/user-attachments/assets/a1177121-f3e8-4111-9d1c-20fc92ae1112)
+
 
 
 ________________________________________
