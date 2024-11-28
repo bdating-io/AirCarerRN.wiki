@@ -15,6 +15,8 @@ Customers register and log in to the platform to post tasks, browse service prov
 * Agree to the terms of service to complete the registration.
 * Log in to the platform and access your dashboard.
 
+![image](https://github.com/user-attachments/assets/a1743886-870b-4ca6-8f58-6ee49faa389b)
+
 ________________________________________
 ## 1.2 Task Creation
 ### Business Process:
