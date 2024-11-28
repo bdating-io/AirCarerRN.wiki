@@ -1,8 +1,8 @@
-# 1. End-to-End Process and Use Case for Customers(Property Managers)
+# 1. End-to-End Process and Use Case for Property Managers
 ________________________________________
 ## 1.1 Login and Signup
 ### Business Process:
-Customers register and log in to the platform to post tasks, browse service providers, and monitor task progress.
+Property Managers register and log in to the platform to post tasks, browse service providers, and monitor task progress.
 ### Use Case:
 * Open the AirCarer app or website.
 * Select "I am a customer" on the role selection screen.
@@ -21,7 +21,7 @@ Customers register and log in to the platform to post tasks, browse service prov
 ________________________________________
 ## 1.2 Task Creation
 ### Business Process:
-Customers create tasks to request cleaning or maintenance services from service providers.
+Property Managers create tasks to request cleaning or maintenance services from service providers.
 ### Use Case:
 * Navigate to the "Need a Hand?" section on the homepage.
 * Enter the task title and specify details such as:
@@ -42,7 +42,7 @@ Customers create tasks to request cleaning or maintenance services from service 
 ________________________________________
 ## 1.3 Property Management
 ### Business Process:
-customers managing properties add and manage properties to streamline task postings.
+Property Managers managing properties add and manage properties to streamline task postings.
 ### Use Case:
 * Navigate to the Property List section and tap Add Property.
 * Enter property details, including:
@@ -56,7 +56,7 @@ customers managing properties add and manage properties to streamline task posti
 ________________________________________
 ## 1.4 Browse Tasks and Offers
 ### Business Process:
-Customers browse through task offers and select suitable service providers.
+Property Managers browse through task offers and select suitable service providers.
 ### Use Case:
 * Open the My Tasks section to view all posted tasks.
 * Tap on a task to view details, offers, and service provider profiles.
@@ -72,7 +72,7 @@ Customers browse through task offers and select suitable service providers.
 ________________________________________
 ## 1.5 Task Monitoring
 ### Business Process:
-Customers and property managers monitor ongoing tasks to ensure timely completion.
+Property Managers monitor ongoing tasks to ensure timely completion.
 ### Use Case:
 * Open the My Tasks section to view all active and completed tasks.
 * Tap on a task to view assigned cleaners, progress timeline, and completion status.
@@ -83,7 +83,7 @@ Customers and property managers monitor ongoing tasks to ensure timely completio
 ________________________________________
 ## 1.6 Profile and Account Management
 ### Business Process:
-Customers and property managers manage their personal or business details, payment options, and preferences.
+Property Managers manage their personal or business details, payment options, and preferences.
 ### Use Case:
 * Navigate to the Account section.
 * Update profile or business details such as:
