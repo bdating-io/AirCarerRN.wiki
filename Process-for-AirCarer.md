@@ -6,6 +6,7 @@ Property Managers register and log in to the platform to post tasks, browse serv
 ### Use Case:
 * Open the AirCarer app or website.
 * Select "I am a customer" on the role selection screen.
+* Choose preferred language.
 * Tap "Login" if you already have an account or "Sign Up" for a new account.
 * Register using one of the following methods:
 > Mobile Number: Enter your phone number, select your country, and tap Continue.
